@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="0dp"
+    android:layout_margin="0dp"
+    android:background="@android:color/white"
+    tools:context=".FirstFragment"
+    >
+
+    <!-- LIST -->
+    <ListView
+        android:id="@+id/listview_second_first"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_margin="0dp"
+        android:padding="0dp"
+        android:dividerHeight="1dp"
+        android:textStyle="bold"
+        android:textColor="@android:color/holo_red_dark"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="0dp"
+        android:layout_marginBottom="0dp"
+        android:layout_marginTop="0dp"
+        >
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/searchLayoutCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/search_customer_name"
+            app:endIconMode="custom"
+            app:endIconDrawable="@drawable/ic_search"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            >
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSearchCustomer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonClear_text"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:text="@string/clear_text"
+            android:layout_marginStart="8dp"
+            />
+    </LinearLayout>
+
+
+    <!-- LIST -->
+    <ListView
+        android:id="@+id/listview_orders"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>
